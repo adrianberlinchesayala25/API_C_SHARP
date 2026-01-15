@@ -1,0 +1,215 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\CampusFP\\source\\repos\\Apis\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{8104E840-6F3C-BED6-3782-CF3069496677}|DigitalizacionSostenibilidad\\DigitalizacionSostenibilidad.csproj|c:\\users\\campusfp\\source\\repos\\apis\\digitalizacionsostenibilidad\\controllers\\indicadorescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8104E840-6F3C-BED6-3782-CF3069496677}|DigitalizacionSostenibilidad\\DigitalizacionSostenibilidad.csproj|solutionrelative:digitalizacionsostenibilidad\\controllers\\indicadorescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8104E840-6F3C-BED6-3782-CF3069496677}|DigitalizacionSostenibilidad\\DigitalizacionSostenibilidad.csproj|c:\\users\\campusfp\\source\\repos\\apis\\digitalizacionsostenibilidad\\dtos\\indicadordto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8104E840-6F3C-BED6-3782-CF3069496677}|DigitalizacionSostenibilidad\\DigitalizacionSostenibilidad.csproj|solutionrelative:digitalizacionsostenibilidad\\dtos\\indicadordto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8104E840-6F3C-BED6-3782-CF3069496677}|DigitalizacionSostenibilidad\\DigitalizacionSostenibilidad.csproj|c:\\users\\campusfp\\source\\repos\\apis\\digitalizacionsostenibilidad\\services\\indicadorservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8104E840-6F3C-BED6-3782-CF3069496677}|DigitalizacionSostenibilidad\\DigitalizacionSostenibilidad.csproj|solutionrelative:digitalizacionsostenibilidad\\services\\indicadorservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8104E840-6F3C-BED6-3782-CF3069496677}|DigitalizacionSostenibilidad\\DigitalizacionSostenibilidad.csproj|c:\\users\\campusfp\\source\\repos\\apis\\digitalizacionsostenibilidad\\repositories\\indicadorrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8104E840-6F3C-BED6-3782-CF3069496677}|DigitalizacionSostenibilidad\\DigitalizacionSostenibilidad.csproj|solutionrelative:digitalizacionsostenibilidad\\repositories\\indicadorrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8104E840-6F3C-BED6-3782-CF3069496677}|DigitalizacionSostenibilidad\\DigitalizacionSostenibilidad.csproj|c:\\users\\campusfp\\source\\repos\\apis\\digitalizacionsostenibilidad\\repositories\\iindicadorrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8104E840-6F3C-BED6-3782-CF3069496677}|DigitalizacionSostenibilidad\\DigitalizacionSostenibilidad.csproj|solutionrelative:digitalizacionsostenibilidad\\repositories\\iindicadorrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8104E840-6F3C-BED6-3782-CF3069496677}|DigitalizacionSostenibilidad\\DigitalizacionSostenibilidad.csproj|c:\\users\\campusfp\\source\\repos\\apis\\digitalizacionsostenibilidad\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8104E840-6F3C-BED6-3782-CF3069496677}|DigitalizacionSostenibilidad\\DigitalizacionSostenibilidad.csproj|solutionrelative:digitalizacionsostenibilidad\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8104E840-6F3C-BED6-3782-CF3069496677}|DigitalizacionSostenibilidad\\DigitalizacionSostenibilidad.csproj|c:\\users\\campusfp\\source\\repos\\apis\\digitalizacionsostenibilidad\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{8104E840-6F3C-BED6-3782-CF3069496677}|DigitalizacionSostenibilidad\\DigitalizacionSostenibilidad.csproj|solutionrelative:digitalizacionsostenibilidad\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8104E840-6F3C-BED6-3782-CF3069496677}|DigitalizacionSostenibilidad\\DigitalizacionSostenibilidad.csproj|c:\\users\\campusfp\\source\\repos\\apis\\digitalizacionsostenibilidad\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{8104E840-6F3C-BED6-3782-CF3069496677}|DigitalizacionSostenibilidad\\DigitalizacionSostenibilidad.csproj|solutionrelative:digitalizacionsostenibilidad\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8104E840-6F3C-BED6-3782-CF3069496677}|DigitalizacionSostenibilidad\\DigitalizacionSostenibilidad.csproj|c:\\users\\campusfp\\source\\repos\\apis\\digitalizacionsostenibilidad\\data\\digitalizacioncontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8104E840-6F3C-BED6-3782-CF3069496677}|DigitalizacionSostenibilidad\\DigitalizacionSostenibilidad.csproj|solutionrelative:digitalizacionsostenibilidad\\data\\digitalizacioncontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8104E840-6F3C-BED6-3782-CF3069496677}|DigitalizacionSostenibilidad\\DigitalizacionSostenibilidad.csproj|c:\\users\\campusfp\\source\\repos\\apis\\digitalizacionsostenibilidad\\models\\indicador.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8104E840-6F3C-BED6-3782-CF3069496677}|DigitalizacionSostenibilidad\\DigitalizacionSostenibilidad.csproj|solutionrelative:digitalizacionsostenibilidad\\models\\indicador.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8104E840-6F3C-BED6-3782-CF3069496677}|DigitalizacionSostenibilidad\\DigitalizacionSostenibilidad.csproj|c:\\users\\campusfp\\source\\repos\\apis\\digitalizacionsostenibilidad\\digitalizacionsostenibilidad.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{8104E840-6F3C-BED6-3782-CF3069496677}|DigitalizacionSostenibilidad\\DigitalizacionSostenibilidad.csproj|solutionrelative:digitalizacionsostenibilidad\\digitalizacionsostenibilidad.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8104E840-6F3C-BED6-3782-CF3069496677}|DigitalizacionSostenibilidad\\DigitalizacionSostenibilidad.csproj|c:\\users\\campusfp\\source\\repos\\apis\\digitalizacionsostenibilidad\\weatherforecast.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8104E840-6F3C-BED6-3782-CF3069496677}|DigitalizacionSostenibilidad\\DigitalizacionSostenibilidad.csproj|solutionrelative:digitalizacionsostenibilidad\\weatherforecast.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "IndicadoresController.cs",
+              "DocumentMoniker": "C:\\Users\\CampusFP\\source\\repos\\Apis\\DigitalizacionSostenibilidad\\Controllers\\IndicadoresController.cs",
+              "RelativeDocumentMoniker": "DigitalizacionSostenibilidad\\Controllers\\IndicadoresController.cs",
+              "ToolTip": "C:\\Users\\CampusFP\\source\\repos\\Apis\\DigitalizacionSostenibilidad\\Controllers\\IndicadoresController.cs",
+              "RelativeToolTip": "DigitalizacionSostenibilidad\\Controllers\\IndicadoresController.cs",
+              "ViewState": "AgIAAFYAAAAAAAAAAAAiwG0AAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-14T09:35:09.787Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "IndicadorService.cs",
+              "DocumentMoniker": "C:\\Users\\CampusFP\\source\\repos\\Apis\\DigitalizacionSostenibilidad\\Services\\IndicadorService.cs",
+              "RelativeDocumentMoniker": "DigitalizacionSostenibilidad\\Services\\IndicadorService.cs",
+              "ToolTip": "C:\\Users\\CampusFP\\source\\repos\\Apis\\DigitalizacionSostenibilidad\\Services\\IndicadorService.cs",
+              "RelativeToolTip": "DigitalizacionSostenibilidad\\Services\\IndicadorService.cs",
+              "ViewState": "AgIAAB8AAAAAAAAAAAAgwC0AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-14T09:32:46.454Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "IndicadorRepository.cs",
+              "DocumentMoniker": "C:\\Users\\CampusFP\\source\\repos\\Apis\\DigitalizacionSostenibilidad\\Repositories\\IndicadorRepository.cs",
+              "RelativeDocumentMoniker": "DigitalizacionSostenibilidad\\Repositories\\IndicadorRepository.cs",
+              "ToolTip": "C:\\Users\\CampusFP\\source\\repos\\Apis\\DigitalizacionSostenibilidad\\Repositories\\IndicadorRepository.cs",
+              "RelativeToolTip": "DigitalizacionSostenibilidad\\Repositories\\IndicadorRepository.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAUwDUAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-14T09:28:03.798Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "IIndicadorRepository.cs",
+              "DocumentMoniker": "C:\\Users\\CampusFP\\source\\repos\\Apis\\DigitalizacionSostenibilidad\\Repositories\\IIndicadorRepository.cs",
+              "RelativeDocumentMoniker": "DigitalizacionSostenibilidad\\Repositories\\IIndicadorRepository.cs",
+              "ToolTip": "C:\\Users\\CampusFP\\source\\repos\\Apis\\DigitalizacionSostenibilidad\\Repositories\\IIndicadorRepository.cs",
+              "RelativeToolTip": "DigitalizacionSostenibilidad\\Repositories\\IIndicadorRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-14T09:23:19.409Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\CampusFP\\source\\repos\\Apis\\DigitalizacionSostenibilidad\\Program.cs",
+              "RelativeDocumentMoniker": "DigitalizacionSostenibilidad\\Program.cs",
+              "ToolTip": "C:\\Users\\CampusFP\\source\\repos\\Apis\\DigitalizacionSostenibilidad\\Program.cs",
+              "RelativeToolTip": "DigitalizacionSostenibilidad\\Program.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAgwBgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-14T09:12:43.062Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\CampusFP\\source\\repos\\Apis\\DigitalizacionSostenibilidad\\appsettings.json",
+              "RelativeDocumentMoniker": "DigitalizacionSostenibilidad\\appsettings.json",
+              "ToolTip": "C:\\Users\\CampusFP\\source\\repos\\Apis\\DigitalizacionSostenibilidad\\appsettings.json",
+              "RelativeToolTip": "DigitalizacionSostenibilidad\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-01-14T09:08:15.182Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "C:\\Users\\CampusFP\\source\\repos\\Apis\\DigitalizacionSostenibilidad\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "DigitalizacionSostenibilidad\\appsettings.Development.json",
+              "ToolTip": "C:\\Users\\CampusFP\\source\\repos\\Apis\\DigitalizacionSostenibilidad\\appsettings.Development.json",
+              "RelativeToolTip": "DigitalizacionSostenibilidad\\appsettings.Development.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-01-14T09:08:05.011Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "DigitalizacionContext.cs",
+              "DocumentMoniker": "C:\\Users\\CampusFP\\source\\repos\\Apis\\DigitalizacionSostenibilidad\\Data\\DigitalizacionContext.cs",
+              "RelativeDocumentMoniker": "DigitalizacionSostenibilidad\\Data\\DigitalizacionContext.cs",
+              "ToolTip": "C:\\Users\\CampusFP\\source\\repos\\Apis\\DigitalizacionSostenibilidad\\Data\\DigitalizacionContext.cs",
+              "RelativeToolTip": "DigitalizacionSostenibilidad\\Data\\DigitalizacionContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAABCAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-14T09:05:23.095Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "IndicadorDto.cs",
+              "DocumentMoniker": "C:\\Users\\CampusFP\\source\\repos\\Apis\\DigitalizacionSostenibilidad\\DTOs\\IndicadorDto.cs",
+              "RelativeDocumentMoniker": "DigitalizacionSostenibilidad\\DTOs\\IndicadorDto.cs",
+              "ToolTip": "C:\\Users\\CampusFP\\source\\repos\\Apis\\DigitalizacionSostenibilidad\\DTOs\\IndicadorDto.cs",
+              "RelativeToolTip": "DigitalizacionSostenibilidad\\DTOs\\IndicadorDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-14T09:03:49.85Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Indicador.cs",
+              "DocumentMoniker": "C:\\Users\\CampusFP\\source\\repos\\Apis\\DigitalizacionSostenibilidad\\Models\\Indicador.cs",
+              "RelativeDocumentMoniker": "DigitalizacionSostenibilidad\\Models\\Indicador.cs",
+              "ToolTip": "C:\\Users\\CampusFP\\source\\repos\\Apis\\DigitalizacionSostenibilidad\\Models\\Indicador.cs",
+              "RelativeToolTip": "DigitalizacionSostenibilidad\\Models\\Indicador.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-14T09:02:53.146Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "DigitalizacionSostenibilidad.csproj",
+              "DocumentMoniker": "C:\\Users\\CampusFP\\source\\repos\\Apis\\DigitalizacionSostenibilidad\\DigitalizacionSostenibilidad.csproj",
+              "RelativeDocumentMoniker": "DigitalizacionSostenibilidad\\DigitalizacionSostenibilidad.csproj",
+              "ToolTip": "C:\\Users\\CampusFP\\source\\repos\\Apis\\DigitalizacionSostenibilidad\\DigitalizacionSostenibilidad.csproj",
+              "RelativeToolTip": "DigitalizacionSostenibilidad\\DigitalizacionSostenibilidad.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-01-14T08:54:54.659Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "WeatherForecast.cs",
+              "DocumentMoniker": "C:\\Users\\CampusFP\\source\\repos\\Apis\\DigitalizacionSostenibilidad\\WeatherForecast.cs",
+              "RelativeDocumentMoniker": "DigitalizacionSostenibilidad\\WeatherForecast.cs",
+              "ToolTip": "C:\\Users\\CampusFP\\source\\repos\\Apis\\DigitalizacionSostenibilidad\\WeatherForecast.cs",
+              "RelativeToolTip": "DigitalizacionSostenibilidad\\WeatherForecast.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-14T08:33:03.775Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

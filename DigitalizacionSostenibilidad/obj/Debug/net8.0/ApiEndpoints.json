@@ -1,0 +1,91 @@
+[
+  {
+    "ContainingType": "DigitalizacionSostenibilidad.Controllers.IndicadoresController",
+    "Method": "GetAll",
+    "RelativePath": "api/Indicadores",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "DigitalizacionSostenibilidad.Controllers.IndicadoresController",
+    "Method": "Create",
+    "RelativePath": "api/Indicadores",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "indicadorDto",
+        "Type": "DigitalizacionSostenibilidad.DTOs.IndicadorDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "DigitalizacionSostenibilidad.Controllers.IndicadoresController",
+    "Method": "Update",
+    "RelativePath": "api/Indicadores/{id}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "indicadorDto",
+        "Type": "DigitalizacionSostenibilidad.DTOs.IndicadorDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "DigitalizacionSostenibilidad.Controllers.IndicadoresController",
+    "Method": "Delete",
+    "RelativePath": "api/Indicadores/{id}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "DigitalizacionSostenibilidad.Controllers.IndicadoresController",
+    "Method": "GetByTipo",
+    "RelativePath": "api/Indicadores/tipo/{tipo}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "tipo",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "DigitalizacionSostenibilidad.Controllers.IndicadoresController",
+    "Method": "GetTotalPorTipo",
+    "RelativePath": "api/Indicadores/total-por-tipo",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  }
+]
