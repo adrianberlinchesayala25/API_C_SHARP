@@ -46,6 +46,57 @@
         }
       }
     },
+    "/api/Indicadores/filtrar": {
+      "get": {
+        "tags": [
+          "Indicadores"
+        ],
+        "parameters": [
+          {
+            "name": "tipo",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "categoria",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "ambito",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "fechaInicio",
+            "in": "query",
+            "schema": {
+              "type": "string",
+              "format": "date-time"
+            }
+          },
+          {
+            "name": "fechaFin",
+            "in": "query",
+            "schema": {
+              "type": "string",
+              "format": "date-time"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
     "/api/Indicadores/tipo/{tipo}": {
       "get": {
         "tags": [
@@ -68,7 +119,75 @@
         }
       }
     },
+    "/api/Indicadores/categoria/{categoria}": {
+      "get": {
+        "tags": [
+          "Indicadores"
+        ],
+        "parameters": [
+          {
+            "name": "categoria",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Indicadores/ambito/{ambito}": {
+      "get": {
+        "tags": [
+          "Indicadores"
+        ],
+        "parameters": [
+          {
+            "name": "ambito",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
     "/api/Indicadores/total-por-tipo": {
+      "get": {
+        "tags": [
+          "Indicadores"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Indicadores/total-por-categoria": {
+      "get": {
+        "tags": [
+          "Indicadores"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Indicadores/total-por-ambito": {
       "get": {
         "tags": [
           "Indicadores"
@@ -122,6 +241,27 @@
         }
       },
       "delete": {
+        "tags": [
+          "Indicadores"
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "get": {
         "tags": [
           "Indicadores"
         ],

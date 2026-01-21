@@ -64,6 +64,90 @@
   },
   {
     "ContainingType": "DigitalizacionSostenibilidad.Controllers.IndicadoresController",
+    "Method": "GetById",
+    "RelativePath": "api/Indicadores/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "DigitalizacionSostenibilidad.Controllers.IndicadoresController",
+    "Method": "GetByAmbito",
+    "RelativePath": "api/Indicadores/ambito/{ambito}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "ambito",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "DigitalizacionSostenibilidad.Controllers.IndicadoresController",
+    "Method": "GetByCategoria",
+    "RelativePath": "api/Indicadores/categoria/{categoria}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "categoria",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "DigitalizacionSostenibilidad.Controllers.IndicadoresController",
+    "Method": "GetByFiltros",
+    "RelativePath": "api/Indicadores/filtrar",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "tipo",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "categoria",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "ambito",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "fechaInicio",
+        "Type": "System.Nullable\u00601[[System.DateTime, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "IsRequired": false
+      },
+      {
+        "Name": "fechaFin",
+        "Type": "System.Nullable\u00601[[System.DateTime, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "DigitalizacionSostenibilidad.Controllers.IndicadoresController",
     "Method": "GetByTipo",
     "RelativePath": "api/Indicadores/tipo/{tipo}",
     "HttpMethod": "GET",
@@ -76,6 +160,26 @@
         "IsRequired": true
       }
     ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "DigitalizacionSostenibilidad.Controllers.IndicadoresController",
+    "Method": "GetTotalPorAmbito",
+    "RelativePath": "api/Indicadores/total-por-ambito",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "DigitalizacionSostenibilidad.Controllers.IndicadoresController",
+    "Method": "GetTotalPorCategoria",
+    "RelativePath": "api/Indicadores/total-por-categoria",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
     "ReturnTypes": []
   },
   {

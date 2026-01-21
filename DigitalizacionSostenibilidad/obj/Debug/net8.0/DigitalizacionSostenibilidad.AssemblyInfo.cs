@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("DigitalizacionSostenibilidad")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+f6fc411db2f4bba83f3b4bc985582aa335b28ae3")]
 [assembly: System.Reflection.AssemblyProductAttribute("DigitalizacionSostenibilidad")]
 [assembly: System.Reflection.AssemblyTitleAttribute("DigitalizacionSostenibilidad")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
